@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solitude Reflection Worksheet — The Power of Solitude</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { background: #f4f7fb; }
+    .ws-wrapper {
+      max-width: 680px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 6px 30px rgba(91,143,185,.15);
+      padding: 3rem 3.5rem 4rem;
+    }
+    .ws-header { text-align: center; margin-bottom: 2.8rem; }
+    .ws-logo { font-size: .8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--primary); font-weight: 700; margin-bottom: 1rem; display: block; }
+    .ws-header h1 { font-family: 'Playfair Display', serif; font-size: 1.9rem; color: var(--text-dark); margin-bottom: .6rem; }
+    .ws-header p { font-size: .95rem; color: var(--text-medium); max-width: 440px; margin: 0 auto; line-height: 1.75; }
+    .ws-divider { width: 50px; height: 3px; background: var(--primary); margin: 1rem auto 0; border-radius: 2px; }
+    .ws-name-row { display: flex; gap: 2rem; margin-bottom: 2.5rem; }
+    .ws-field { flex: 1; }
+    .ws-field label { display: block; font-size: .78rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--primary); margin-bottom: .4rem; }
+    .ws-field .field-line { height: 1px; background: #cdd8e3; width: 100%; }
+    .ws-question { margin-bottom: 2.4rem; }
+    .ws-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; background: var(--primary); color: white; border-radius: 50%; font-size: .82rem; font-weight: 700; margin-right: .65rem; flex-shrink: 0; }
+    .ws-q-row { display: flex; align-items: flex-start; margin-bottom: .85rem; }
+    .ws-q-text { font-size: .97rem; font-weight: 700; color: var(--text-dark); line-height: 1.5; padding-top: .18rem; }
+    .answer-lines { display: flex; flex-direction: column; gap: .9rem; padding-left: 2.4rem; }
+    .al { height: 1px; background: #d5e2ec; }
+    .ws-footer { text-align: center; margin-top: 3rem; padding-top: 1.8rem; border-top: 1px solid var(--gray-medium); }
+    .ws-footer p { font-size: .82rem; color: var(--text-light); line-height: 1.7; }
+    .print-btn {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: var(--primary); color: white; border: none;
+      padding: .75rem 1.8rem; border-radius: 50px; font-size: .9rem;
+      font-weight: 700; cursor: pointer; transition: all .25s ease;
+      margin-bottom: 1.5rem;
+    }
+    .print-btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+    .back-link { display: block; margin-top: .8rem; font-size: .85rem; color: var(--primary); text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    @media print {
+      body { background: white; }
+      .ws-wrapper { box-shadow: none; border-radius: 0; padding: 1.5rem 2rem; margin: 0; max-width: 100%; }
+      .print-btn, .back-link, .ws-footer .no-print { display: none !important; }
+      .ws-question { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="ws-wrapper">
+
+  <div class="ws-header">
+    <span class="ws-logo">The Power of Solitude</span>
+    <h1>Solitude Reflection Worksheet</h1>
+    <p>Take a few quiet minutes to answer these questions honestly. There are no right or wrong answers — only your own.</p>
+    <div class="ws-divider"></div>
+  </div>
+
+  <div class="ws-name-row">
+    <div class="ws-field">
+      <label>Name</label>
+      <div class="field-line"></div>
+    </div>
+    <div class="ws-field">
+      <label>Date</label>
+      <div class="field-line"></div>
+    </div>
+  </div>
+
+  <div class="ws-question">
+    <div class="ws-q-row">
+      <span class="ws-num">1</span>
+      <span class="ws-q-text">What are three activities I enjoy doing alone?</span>
+    </div>
+    <div class="answer-lines">
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+    </div>
+  </div>
+
+  <div class="ws-question">
+    <div class="ws-q-row">
+      <span class="ws-num">2</span>
+      <span class="ws-q-text">When do I feel most peaceful by myself?</span>
+    </div>
+    <div class="answer-lines">
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+    </div>
+  </div>
+
+  <div class="ws-question">
+    <div class="ws-q-row">
+      <span class="ws-num">3</span>
+      <span class="ws-q-text">How does quiet time help me think or feel better?</span>
+    </div>
+    <div class="answer-lines">
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+    </div>
+  </div>
+
+  <div class="ws-question">
+    <div class="ws-q-row">
+      <span class="ws-num">4</span>
+      <span class="ws-q-text">What is one healthy way I can use solitude this week?</span>
+    </div>
+    <div class="answer-lines">
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+    </div>
+  </div>
+
+  <div class="ws-question">
+    <div class="ws-q-row">
+      <span class="ws-num">5</span>
+      <span class="ws-q-text">How can I tell the difference between solitude and loneliness in my own life?</span>
+    </div>
+    <div class="answer-lines">
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+    </div>
+  </div>
+
+  <div class="ws-question">
+    <div class="ws-q-row">
+      <span class="ws-num">6</span>
+      <span class="ws-q-text">What is one personal goal I can work on during quiet time?</span>
+    </div>
+    <div class="answer-lines">
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+      <div class="al"></div>
+    </div>
+  </div>
+
+  <div class="ws-footer">
+    <button class="print-btn" onclick="window.print()">&#128438; Print or Save as PDF</button>
+    <p class="no-print" style="margin-bottom:.5rem;">Use <strong>Ctrl+P</strong> (Windows) or <strong>Cmd+P</strong> (Mac) to print or save as a PDF file.</p>
+    <a href="resources.html" class="back-link no-print">&#8592; Back to Resources</a>
+    <p style="margin-top:1.2rem;">The Power of Solitude &copy; 2026</p>
+  </div>
+
+</div>
+
+</body>
+</html>
