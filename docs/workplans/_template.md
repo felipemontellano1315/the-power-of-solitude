@@ -20,20 +20,20 @@ explicitly to prevent scope creep).
 
 ## Risk + reversibility
 
-- **Tier (0-3)**: 0 = local reversible, 1 = local irreversible, 2 = remote/family-visible, 3 = external/permanent
+- **Tier (0-3)**: 0 = local reversible, 1 = local irreversible, 2 = remote/user-visible, 3 = external/permanent
 - **Rollback plan**: how to undo if the change goes wrong post-deploy
 - **Blast radius**: what breaks if this code path fails
 
 ## Security considerations
 
-- NIST SP 800-53 controls touched (if relevant)
+- Security controls touched (auth, input validation, data handling), if relevant
 - Secrets handled (none allowed unless explicitly justified)
 - New attack surface introduced
 - Permission implications (does anything get newly exposed?)
 
 ## Verification plan
 
-- Unit tests / pytest runs needed
+- Tests or checks to run
 - Manual smoke tests
 - What "done" looks like (concrete observable behavior)
 
